@@ -64,7 +64,7 @@ function handleClick(songLibrary) {
             if(choice.album === "Singles" && choice === "Savior of the Nations Come") {
                 choice.album === "Advent, No. 2";
             }
-            if(choice.album === "Volume One" && choice.song === "In Christ Alone") {
+            if(choice.album === "The Worship Initiative Volume One" && choice.song === "In Christ Alone") {
                 processedSong += "-vol-1";
             }
             if (choice.album === "Behold & Believe" && song.choice === "Psalm 23 (Surely Goodness, Surely Mercy)") {
